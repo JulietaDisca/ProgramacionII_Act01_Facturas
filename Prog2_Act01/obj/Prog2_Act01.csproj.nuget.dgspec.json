@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Hp 15-Ef2514\\OneDrive\\Escritorio\\2DO CUATRI APUNTES\\PROGRAMACIÓN II\\VSCode\\Prog2_Act01\\Prog2_Act01.csproj": {}
+    "C:\\Users\\Hp 15-Ef2514\\OneDrive\\Escritorio\\2DO CUATRI APUNTES\\PROGRAMACIÓN II\\Proyectos\\TUP_421480_1w1_DiscaJulieta\\Prog2_Act01\\Prog2_Act01.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Hp 15-Ef2514\\OneDrive\\Escritorio\\2DO CUATRI APUNTES\\PROGRAMACIÓN II\\VSCode\\Prog2_Act01\\Prog2_Act01.csproj": {
+    "C:\\Users\\Hp 15-Ef2514\\OneDrive\\Escritorio\\2DO CUATRI APUNTES\\PROGRAMACIÓN II\\Proyectos\\TUP_421480_1w1_DiscaJulieta\\Prog2_Act01\\Prog2_Act01.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Hp 15-Ef2514\\OneDrive\\Escritorio\\2DO CUATRI APUNTES\\PROGRAMACIÓN II\\VSCode\\Prog2_Act01\\Prog2_Act01.csproj",
+        "projectUniqueName": "C:\\Users\\Hp 15-Ef2514\\OneDrive\\Escritorio\\2DO CUATRI APUNTES\\PROGRAMACIÓN II\\Proyectos\\TUP_421480_1w1_DiscaJulieta\\Prog2_Act01\\Prog2_Act01.csproj",
         "projectName": "Prog2_Act01",
-        "projectPath": "C:\\Users\\Hp 15-Ef2514\\OneDrive\\Escritorio\\2DO CUATRI APUNTES\\PROGRAMACIÓN II\\VSCode\\Prog2_Act01\\Prog2_Act01.csproj",
+        "projectPath": "C:\\Users\\Hp 15-Ef2514\\OneDrive\\Escritorio\\2DO CUATRI APUNTES\\PROGRAMACIÓN II\\Proyectos\\TUP_421480_1w1_DiscaJulieta\\Prog2_Act01\\Prog2_Act01.csproj",
         "packagesPath": "C:\\Users\\Hp 15-Ef2514\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Hp 15-Ef2514\\OneDrive\\Escritorio\\2DO CUATRI APUNTES\\PROGRAMACIÓN II\\VSCode\\Prog2_Act01\\obj\\",
+        "outputPath": "C:\\Users\\Hp 15-Ef2514\\OneDrive\\Escritorio\\2DO CUATRI APUNTES\\PROGRAMACIÓN II\\Proyectos\\TUP_421480_1w1_DiscaJulieta\\Prog2_Act01\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -49,6 +49,12 @@
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Data.SqlClient": {
+              "target": "Package",
+              "version": "[6.1.1, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",

@@ -8,7 +8,7 @@ using Prog2_Act01.Domain;
 
 namespace Prog2_Act01.Services
 {
-    public class DetalleFacturaService
+    public class DetalleFacturaService : IDetalleFacturaService
     {
         public DetalleFacturaService() { }
 

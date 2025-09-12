@@ -3,7 +3,7 @@ using Prog2_Act01.Domain;
 
 namespace Prog2_Act01.Services
 {
-    public class FacturaService
+    public class FacturaService : IFacturaService
     {
 
         public FacturaService() { }
@@ -27,7 +27,7 @@ namespace Prog2_Act01.Services
             return factura;
         }
 
-        public int SaveFactura(Factura factura)
+        public Factura SaveFactura(Factura factura)
         {
             using var uow = new UnitOfWork();
             try
@@ -44,7 +44,7 @@ namespace Prog2_Act01.Services
                     }
                 }   
                 uow.Commit();
-                return idFactura;
+                return GetFacturaById(idFactura);
             }
             catch (Exception)
             {

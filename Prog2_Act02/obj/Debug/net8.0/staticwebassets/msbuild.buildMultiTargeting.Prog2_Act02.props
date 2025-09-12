@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Prog2_Act02.props" />
+</Project>
